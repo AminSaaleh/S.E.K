@@ -1,0 +1,551 @@
+:root{
+  /* Elegant, logo-matching monochrome theme */
+  --bg:#050505;
+  --card:#0b0b0b;
+  --muted:rgba(255,255,255,.72);
+  --text:#ffffff;
+  --accent:#ffffff;
+  --line:rgba(255,255,255,.14);
+  --shadow: 0 18px 55px rgba(0,0,0,.55);
+  --radius:18px;
+  --max:1120px;
+  --font: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Noto Sans", "Helvetica Neue", sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; font-family:var(--font);
+  background:
+    radial-gradient(900px 520px at 50% -15%, rgba(255,255,255,.08), transparent 62%),
+    var(--bg);
+  color:var(--text);
+}
+a{color:inherit; text-decoration:none}
+.wrap{max-width:var(--max); margin:0 auto; padding:0 18px}
+
+/* Topbar */
+.topbar{
+  position:sticky; top:0; z-index:20;
+  background: rgba(5,5,5,.78);
+  backdrop-filter: blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex; align-items:center; justify-content:space-between;
+  padding:14px 0; gap:14px;
+}
+.brand{display:flex; align-items:center; gap:12px; font-weight:800; letter-spacing:.4px}
+.logo{
+  width:38px; height:38px; border-radius:12px;
+  background: linear-gradient(180deg, rgba(255,255,255,.12), rgba(255,255,255,.03));
+  box-shadow: var(--shadow);
+  display:grid; place-items:center;
+  color:#fff; font-weight:900;
+}
+.menu{display:flex; gap:18px; align-items:center}
+.menu a{opacity:.9; padding:8px 6px; border-radius:10px}
+.menu a:hover{opacity:1; background:rgba(255,255,255,.04)}
+
+.cta{display:flex; gap:10px; align-items:center; flex-wrap:wrap; justify-content:flex-end}
+.btn{
+  display:inline-flex; align-items:center; justify-content:center;
+  padding:10px 14px; border-radius:12px;
+  border:1px solid var(--line);
+  background: rgba(255,255,255,.03);
+  font-weight:800;
+}
+.btn:hover{border-color:rgba(255,255,255,.45)}
+.btn.primary{
+  background: linear-gradient(180deg, rgba(255,255,255,.98), rgba(235,235,235,.92));
+  border-color: transparent;
+  color:#000;
+}
+.btn.primary:hover{filter:brightness(.98)}
+.btn.ghost{background:transparent}
+
+/* Mobile nav */
+.mobileToggle{display:none}
+.mobileMenu{display:none; padding:0 0 14px}
+.mobileMenu a{display:block; padding:10px 12px; border-radius:12px; border:1px solid var(--line); background:rgba(255,255,255,.03); margin-top:10px}
+
+/* Cards & layout */
+.card{
+  background: linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.02));
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  box-shadow: var(--shadow);
+}
+section{padding:26px 0}
+.sectionTitle{display:flex; align-items:baseline; justify-content:space-between; gap:12px; margin-bottom:14px}
+h1,h2,h3{letter-spacing:-.02em}
+h1{margin:.6rem 0 .7rem; font-size:2.25rem; line-height:1.12}
+h2{margin:0; font-size:1.35rem}
+.muted{color:var(--muted); line-height:1.6}
+.lead{color:rgba(255,255,255,.86); font-size:1.05rem; line-height:1.6; margin:0 0 16px}
+.kicker{color:var(--accent); font-weight:900; letter-spacing:.16em; text-transform:uppercase; font-size:.78rem}
+
+.hero{padding:54px 0 28px}
+.heroGrid{display:grid; grid-template-columns: 1.2fr .8fr; gap:18px; align-items:stretch}
+.heroMain{padding:26px}
+.heroSide{padding:18px}
+.sideTitle{font-weight:900; margin:4px 0 10px}
+.sideText{color:rgba(255,255,255,.78); line-height:1.55; margin:0 0 12px}
+
+.trust{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; margin-top:14px}
+.pill{
+  padding:10px 12px; border-radius:14px;
+  border:1px solid var(--line);
+  background: rgba(255,255,255,.04);
+  color:rgba(255,255,255,.92);
+  font-weight:750; font-size:.92rem;
+}
+
+.grid3{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px}
+.two{display:grid; grid-template-columns:1fr 1fr; gap:14px}
+
+.service{padding:16px}
+.service h3{margin:6px 0 6px; font-size:1.02rem}
+.service p{margin:0; color:rgba(255,255,255,.78); line-height:1.6}
+.tag{display:inline-flex; padding:6px 10px; border-radius:999px; border:1px solid var(--line); color:rgba(255,255,255,.86); font-weight:800; font-size:.8rem}
+.more{display:inline-flex; margin-top:10px; color:var(--accent); font-weight:900}
+
+.box{padding:18px}
+.steps{display:grid; gap:10px; margin-top:10px}
+.step{display:flex; gap:12px; padding:12px; border-radius:14px; border:1px solid var(--line); background: rgba(255,255,255,.03)}
+.num{
+  width:28px; height:28px; border-radius:10px;
+  display:grid; place-items:center; font-weight:1000;
+  background: rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.18); color:var(--accent);
+  flex: 0 0 auto;
+}
+
+/* Forms */
+form{display:grid; gap:10px; margin-top:10px}
+input, textarea, select{
+  width:100%;
+  padding:12px 12px;
+  border-radius:12px;
+  border:1px solid var(--line);
+  background: rgba(0,0,0,.18);
+  color:var(--text);
+  outline:none;
+}
+textarea{min-height:110px; resize:vertical}
+.formRow{display:grid; grid-template-columns:1fr 1fr; gap:10px}
+.fine{font-size:.85rem; color:rgba(255,255,255,.65); line-height:1.45}
+
+/* Breadcrumb */
+.breadcrumb{display:flex; gap:10px; align-items:center; color:rgba(255,255,255,.72); font-weight:700; font-size:.92rem}
+.breadcrumb a{opacity:.9}
+.breadcrumb a:hover{opacity:1}
+
+/* Footer */
+footer{border-top:1px solid var(--line); padding:18px 0; margin-top:14px; color:rgba(255,255,255,.74)}
+
+/* Responsive */
+@media (max-width: 900px){
+  .heroGrid{grid-template-columns:1fr}
+  .grid3{grid-template-columns:1fr}
+  .two{grid-template-columns:1fr}
+  .menu{display:none}
+  .mobileToggle{display:inline-flex}
+  h1{font-size:1.9rem}
+  .formRow{grid-template-columns:1fr}
+}
+
+/* Brand: use the provided logo mark + wordmark */
+.logoMark{
+  width:44px;
+  height:44px;
+  object-fit:contain;
+  border-radius:14px;
+  background: rgba(255,255,255,.06);
+  border:1px solid var(--line);
+  box-shadow: var(--shadow);
+}
+.logoWord{
+  height:28px;
+  width:auto;
+  object-fit:contain;
+  filter: grayscale(1) contrast(1.15) brightness(1.15);
+}
+.brandText{display:flex;flex-direction:column;line-height:1.12}
+.brandTag{font-size:.78rem;color:rgba(255,255,255,.70);font-weight:650; letter-spacing:.08em; text-transform:uppercase}
+
+/* Mobile menu */
+.mobileMenu{display:none; padding:8px 0 16px; border-top:1px solid var(--line)}
+.mobileMenu[data-open="true"]{display:grid; gap:10px}
+.mobileMenu a{padding:10px 12px; border-radius:12px; border:1px solid var(--line); background: rgba(255,255,255,.03)}
+
+/* Page layouts */
+.pageHero{padding:30px 0 10px}
+.pageTitle, .pageHeroCard{padding:18px}
+.pageTitle h1, .pageHeroCard h1{margin:.35rem 0 .45rem; font-size:1.85rem; line-height:1.18}
+.pageTitle .lead, .pageHeroCard .lead{margin:0; color:rgba(255,255,255,.86); line-height:1.65}
+.inlineCtas{display:flex; gap:10px; flex-wrap:wrap; margin-top:12px}
+
+.list{margin:10px 0 0; padding-left:18px}
+.list li{margin:8px 0; color:rgba(255,255,255,.82); line-height:1.55}
+
+.faq{display:grid; gap:10px; margin-top:10px}
+.faqItem{border:1px solid var(--line); background: rgba(255,255,255,.03); border-radius:14px; padding:10px 12px}
+.faqItem summary{cursor:pointer; font-weight:800}
+.faqItem summary::-webkit-details-marker{display:none}
+.faqItem[open]{border-color:rgba(255,255,255,.32)}
+
+.kpiGrid{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; margin-top:12px}
+.kpi{border:1px solid var(--line); background: rgba(255,255,255,.03); border-radius:14px; padding:12px}
+.kpi b{display:block; margin-bottom:4px}
+.kpi .muted{margin:0}
+
+.table{width:100%; border-collapse:collapse; overflow:hidden; border-radius:14px; border:1px solid var(--line)}
+.table th, .table td{padding:12px; text-align:left; border-bottom:1px solid var(--line)}
+.table th{background:rgba(255,255,255,.03)}
+
+@media (max-width: 900px){
+  .kpiGrid{grid-template-columns:1fr}
+}
+
+
+
+/* ===============================
+   LIGHT THEME OVERRIDES (FIX)
+   White background + readable text
+   =============================== */
+
+:root{
+  --bg:#ffffff;
+  --card:#ffffff;
+  --text:#111111;
+  --muted:rgba(0,0,0,.68);
+  --line:rgba(0,0,0,.12);
+  --shadow: 0 12px 28px rgba(0,0,0,.12);
+}
+
+/* Page background + default text */
+body{
+  background:#ffffff !important;
+  color:var(--text) !important;
+}
+
+/* Topbar stays dark for contrast */
+.topbar{
+  background: rgba(12,12,12,.96) !important;
+  border-bottom:1px solid rgba(255,255,255,.14) !important;
+}
+.topbar a, .topbar .brandTag, .topbar .menu a{ color:#ffffff !important; }
+.menu a{ opacity:.92 !important; }
+.menu a:hover{ background:rgba(255,255,255,.08) !important; opacity:1 !important; }
+
+/* Buttons */
+.btn{
+  border:1px solid rgba(0,0,0,.14) !important;
+  background: rgba(0,0,0,.03) !important;
+  color:#111 !important;
+}
+.btn:hover{ background: rgba(0,0,0,.06) !important; border-color: rgba(0,0,0,.22) !important; }
+.btn.primary{
+  background:#111 !important;
+  color:#fff !important;
+  border-color:#111 !important;
+}
+.btn.primary:hover{ filter:brightness(1.02) !important; }
+
+/* Cards + content blocks */
+.card{
+  background:#ffffff !important;
+  border:1px solid rgba(0,0,0,.12) !important;
+  box-shadow: 0 10px 24px rgba(0,0,0,.12) !important;
+}
+.kicker{ color:#111 !important; }
+.lead{ color:rgba(0,0,0,.78) !important; }
+.muted{ color:rgba(0,0,0,.68) !important; }
+
+/* Headings & text everywhere */
+h1,h2,h3{ color:#111 !important; }
+p, li, .sideText, .service p{ color:rgba(0,0,0,.78) !important; }
+
+/* Pills / tags / small boxes */
+.pill, .tag, .step, .faqItem, .kpi{
+  background:#ffffff !important;
+  border:1px solid rgba(0,0,0,.12) !important;
+  color:#111 !important;
+}
+.pill{ font-weight:750 !important; }
+.more{ color:#111 !important; }
+
+.num{
+  background: rgba(0,0,0,.05) !important;
+  border:1px solid rgba(0,0,0,.14) !important;
+  color:#111 !important;
+}
+
+/* Forms */
+input, textarea, select{
+  background:#ffffff !important;
+  color:#111 !important;
+  border:1px solid rgba(0,0,0,.14) !important;
+}
+::placeholder{ color:rgba(0,0,0,.45) !important; }
+.fine{ color:rgba(0,0,0,.62) !important; }
+
+/* Breadcrumb + footer */
+.breadcrumb{ color:rgba(0,0,0,.65) !important; }
+footer{
+  border-top:1px solid rgba(0,0,0,.10) !important;
+  color:rgba(0,0,0,.65) !important;
+}
+
+/* Tables */
+.table{
+  border:1px solid rgba(0,0,0,.12) !important;
+}
+.table th{
+  background: rgba(0,0,0,.03) !important;
+  color:#111 !important;
+}
+.table td{ color:#111 !important; }
+.table th, .table td{ border-bottom:1px solid rgba(0,0,0,.10) !important; }
+
+/* Mobile menu: readable on dark header */
+.mobileMenu a{
+  background: rgba(255,255,255,.06) !important;
+  border:1px solid rgba(255,255,255,.18) !important;
+  color:#fff !important;
+}
+
+
+
+
+/* ===============================
+   BRAND / LOGO – größer & edler
+   =============================== */
+
+.logoMark{
+  width:56px;
+  height:56px;
+  border-radius:16px;
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.logoWord{
+  height:34px;
+  transition: opacity .25s ease;
+}
+
+.brand{
+  gap:14px;
+}
+
+.brand:hover .logoMark{
+  transform: translateY(-1px) scale(1.03);
+  box-shadow: 0 14px 30px rgba(0,0,0,.18);
+}
+
+/* ===============================
+   MICRO INTERACTIONS – clean & modern
+   =============================== */
+
+.card{
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.card:hover{
+  transform: translateY(-4px);
+  box-shadow: 0 18px 38px rgba(0,0,0,.18);
+}
+
+.btn{
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.btn:hover{
+  transform: translateY(-1px);
+  box-shadow: 0 6px 14px rgba(0,0,0,.18);
+}
+
+/* Section fade-in */
+section{
+  animation: fadeUp .6s ease both;
+}
+
+@keyframes fadeUp{
+  from{
+    opacity:0;
+    transform: translateY(12px);
+  }
+  to{
+    opacity:1;
+    transform:none;
+  }
+}
+
+/* Navigation underline hover */
+.menu a{
+  position:relative;
+}
+
+.menu a::after{
+  content:"";
+  position:absolute;
+  left:50%;
+  bottom:4px;
+  width:0;
+  height:2px;
+  background:#ffffff;
+  transition:.25s ease;
+  transform:translateX(-50%);
+}
+
+.menu a:hover::after{
+  width:60%;
+}
+
+
+
+/* ===============================
+   HEADER / NAV FIX (no wrapping)
+   =============================== */
+
+/* keep navigation items on one line */
+.nav{gap:10px}
+.menu{gap:14px; flex-wrap:nowrap}
+.menu a{white-space:nowrap}
+
+/* keep brand compact so menu has space */
+.brand{gap:12px}
+.logoMark{width:52px;height:52px} /* slight reduce to prevent overflow */
+.logoWord{height:32px}
+
+/* prevent CTA from forcing wraps */
+.cta{flex-wrap:nowrap}
+.cta .btn{white-space:nowrap}
+
+/* on medium screens: slightly tighter typography */
+@media (max-width: 1080px){
+  .menu{gap:12px}
+  .menu a{font-size:.95rem}
+  .logoMark{width:48px;height:48px}
+  .logoWord{height:30px}
+}
+
+/* on small screens header already switches to mobile menu */
+
+
+/* ===============================
+   SEK-UNITY BRAND (single logo)
+   =============================== */
+.brand{display:flex; align-items:center; gap:12px; text-decoration:none}
+.logoMain{
+  height:44px;
+  width:auto;
+  object-fit:contain;
+  display:block;
+}
+.brandName{
+  font-weight:900;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  font-size:.9rem;
+  white-space:nowrap;
+}
+
+/* Keep header items from wrapping */
+.menu a{white-space:nowrap}
+.cta{flex-wrap:nowrap}
+
+
+/* ===============================
+   FINAL LOGO SIZE ADJUSTMENT
+   =============================== */
+.logoMain{
+  height:72px;      /* deutlich größer */
+  width:auto;
+}
+
+@media (max-width:1080px){
+  .logoMain{height:64px}
+}
+@media (max-width:768px){
+  .logoMain{height:56px}
+}
+
+
+/* ===============================
+   CARD SPACING FIX (unten zu eng)
+   =============================== */
+
+.card{
+  padding:26px !important;
+}
+
+.service{
+  padding:24px !important;
+}
+
+.box{
+  padding:26px !important;
+}
+
+.step{
+  padding:18px !important;
+}
+
+.pill,
+.tag{
+  padding:10px 16px !important;
+}
+
+h2{
+  margin-bottom:12px;
+}
+
+p{
+  margin-top:6px;
+}
+
+
+/* ===============================
+   FINAL ADJUSTMENTS – LOGO & CTA
+   =============================== */
+
+/* Logo EVEN bigger */
+.logoMain{
+  height:92px;   /* sehr präsent */
+  width:auto;
+}
+
+@media (max-width:1080px){
+  .logoMain{height:78px}
+}
+@media (max-width:768px){
+  .logoMain{height:64px}
+}
+
+/* CTA Buttons more padding */
+.btn{
+  padding:14px 22px !important;
+  font-size:1rem;
+}
+
+.btn.primary{
+  padding:15px 26px !important;
+}
+
+/* Specific CTA rows spacing */
+.centerRow{
+  margin-top:22px;
+}
+
+.heroButtons{
+  gap:14px;
+}
+
+.ctaBandButtons{
+  gap:14px;
+}
+
+/* Better breathing room around CTA sections */
+.ctaBandInner{
+  padding:32px !important;
+}

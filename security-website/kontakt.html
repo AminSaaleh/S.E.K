@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kontakt | Sicherheitsdienst</title>
+  <meta name="description" content="Kontaktieren Sie uns für Objektschutz, Veranstaltungsschutz oder Revierdienst. Angebot anfragen oder Rückruf vereinbaren." />
+  <link rel="icon" href="assets/brand.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <div class="nav">
+        <a class="brand" href="index.html" aria-label="Startseite">
+          <img class="logoMain" src="assets/sek-unity-logo.png" alt="S:E.K-UNITY Logo" />
+          <div class="brandText">
+            <div class="brandName">S:E.K-UNITY</div>
+          </div>
+        </a>
+        <nav class="menu" aria-label="Hauptnavigation">
+          <a href="leistungen.html">Leistungen</a>
+          <a href="branchen.html">Branchen</a>
+          <a href="ueber-uns.html">Über uns</a>
+          <a href="https://s-e-k-urity-shop.sumupstore.com/" target="_blank" rel="noopener">Shop</a>
+          <a class="active" href="kontakt.html">Kontakt</a>
+        </nav>
+        <div class="cta">
+          <a class="btn" href="tel:+49123456789">📞 +49 123 456789</a>
+          <a class="btn primary" href="kontakt.html">Angebot anfragen</a>
+          <button class="btn mobileToggle" type="button" aria-label="Menü" data-mobile-toggle>☰</button>
+        </div>
+      </div>
+      <div class="mobileMenu" data-mobile-menu data-open="false">
+        <a href="leistungen.html">Leistungen</a>
+        <a href="branchen.html">Branchen</a>
+        <a href="ueber-uns.html">Über uns</a>
+        <a href="https://s-e-k-urity-shop.sumupstore.com/" target="_blank" rel="noopener">Shop</a>
+        <a href="kontakt.html">Kontakt</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="pageHero">
+      <div class="wrap">
+        <div class="card pageHeroCard">
+          <div class="kicker">Kontakt</div>
+          <h1>Beratung & Angebot anfragen</h1>
+          <p class="lead">Schildern Sie kurz Objekt/Event, Zeitraum und Ort. Wir melden uns zeitnah mit Rückfragen und einem Lösungsvorschlag.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap two">
+        <div class="card box">
+          <h2>Kontaktformular</h2>
+          <p class="muted">Für eine schnelle Einschätzung helfen: Leistung, Adresse, Zeitraum, gewünschte Stärke (falls bekannt).</p>
+
+          <form class="form" action="#" method="post">
+            <div class="formRow">
+              <input type="text" name="name" placeholder="Name / Firma" required />
+              <input type="tel" name="phone" placeholder="Telefon" required />
+            </div>
+            <input type="email" name="email" placeholder="E-Mail" required />
+            <div class="formRow">
+              <input type="text" name="ort" placeholder="Ort / Einsatzgebiet" />
+              <input type="text" name="zeitraum" placeholder="Zeitraum (Datum/Uhrzeit)" />
+            </div>
+            <textarea name="message" placeholder="Kurzbeschreibung (Leistung, Situation, Besonderheiten)"></textarea>
+            <button class="btn primary" type="submit">Anfrage senden</button>
+            <p class="fine">Hinweis: Das Template sendet noch nicht wirklich. Wenn du willst, baue ich dir das Formular direkt an E-Mail (PHP) oder einen Dienst (Formspree) an.</p>
+          </form>
+        </div>
+
+        <div class="card box">
+          <h2>Direkt erreichen</h2>
+          <p class="muted">
+            <b>Telefon:</b> <a href="tel:+49123456789">+49 123 456789</a><br>
+            <b>E-Mail:</b> <a href="mailto:info@domain.de">info@domain.de</a><br>
+            <b>Adresse:</b> Musterstraße 1, 12345 Musterstadt
+          </p>
+
+          <div class="card mapBox">
+            <div class="muted" style="padding:14px">
+              Karte einfügen (Google Maps oder OpenStreetMap iFrame).<br>
+              Tipp: Für OSM kannst du ein iFrame über OpenStreetMap exportieren.
+            </div>
+          </div>
+
+          <div style="display:flex; gap:10px; margin-top:12px; flex-wrap:wrap">
+            <a class="btn" href="tel:+49123456789">📞 Anrufen</a>
+            <a class="btn" href="mailto:info@domain.de">✉️ E-Mail</a>
+            <a class="btn" href="#">💬 WhatsApp (optional)</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footerRow">
+      <div>© <span id="y"></span> Dein Sicherheitsdienst</div>
+      <div class="footerLinks">
+        <a href="impressum.html">Impressum</a>
+        <a href="datenschutz.html">Datenschutz</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
